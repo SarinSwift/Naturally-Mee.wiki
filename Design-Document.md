@@ -1,5 +1,5 @@
 # Naturally Mee
-Naturally Mee is a space where  explore natural skincare products. This app enables users to learn more about these products and to make purchases. 
+Naturally Mee is a space where users explore natural skincare products. This app enables users to learn more about these products and to make purchases. 
 ​
 ## Audience
 Naturally Mee caters to individuals who care about what they're putting on or in their bodies. 
