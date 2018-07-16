@@ -13,14 +13,14 @@ From there, users can browse through an array of all natural skincare products. 
 ## Models
 <li>posterImage: UIImage</li>
 <li>title: String</li>
-description: String
-thumbnailImage:UIImage
-productTitle: String
-button?
-price: float 
-productImage:UIImage
-productDescription: String
-button?
+<li>description: String</li>
+<li>thumbnailImage:UIImage</li>
+<li>productTitle: String</li>
+<li>button?</li>
+<li>price: float</li>
+<li>productImage:UIImage</li>
+<li>productDescription: String</li>
+<li>button?<li/>
 
 ## Views
 Collection View
