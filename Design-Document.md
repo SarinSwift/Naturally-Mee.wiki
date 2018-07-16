@@ -3,7 +3,7 @@ Naturally Mee is a space where users can explore natural skincare products. This
 ​
 ## Audience
 Naturally Mee caters to individuals who care about what they're putting on or in their bodies. 
-Our app is for people who appreciate what they look like naturally and are desiring to find products that support them. 
+Our app is for people who appreciate what they look like naturally and desire to find products that support them. 
 
 ## Experience
 When a user opens the app, they have the option of learning more about Naturally Mee.
