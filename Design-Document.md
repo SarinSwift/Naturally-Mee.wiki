@@ -1,21 +1,35 @@
-# My App Name
-[1-2 sentence description of the app]
+# Naturally Mee
+Naturally Mee is a space where  explore natural skincare products. This app enables users to learn more about these products and to make purchases. 
 ​
 ## Audience
-[Who cares/uses it? why?]
-​
+Naturally Mee caters to individuals who care about what they're putting on or in their bodies. 
+Our app is for people who appreciate what they look like naturally and are desiring to find products that support them. 
+
 ## Experience
-A user opens the app... [complete this thought]
-​
+When a user opens the app, they have the option of learning more about Naturally Mee.
+From there, users can browse through an array of all natural skincare products. By clicking on an item, users can learn more about a particular product and can be redirected to a site where they can purchase that product. 
+
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
-​
+posterImage: UIImage
+title: String
+description: String
+thumbnailImage:UIImage
+productTitle: String
+button?
+price: float 
+productImage:UIImage
+productDescription: String
+button?
+
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​
+Collection View
+
+
 ## Controllers
-[What controllers will we need? What will they do?]
+MainViewController-- displays logo, "new user" and "view products" buttons, and provides a short description of Naturally Mee
+ProductDisplayViewController-- displays 4 products with labels, and buttons that lead users to "ProductDetailViewController"
+ProductDetailViewController-- includes an image of a specific product with the name of the product, a brief description, the price, and a button that links you to a site where you can purchase that product. 
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
