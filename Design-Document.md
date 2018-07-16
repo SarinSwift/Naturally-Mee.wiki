@@ -11,8 +11,8 @@ From there, users can browse through an array of all natural skincare products. 
 
 # Technical
 ## Models
-posterImage: UIImage
-title: String
+<li>posterImage: UIImage</li>
+<li>title: String</li>
 description: String
 thumbnailImage:UIImage
 productTitle: String
