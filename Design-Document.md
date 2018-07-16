@@ -27,11 +27,11 @@ Collection View
 
 
 ## Controllers
-<li>MainViewController: displays logo, "new user" and "view products" buttons, and provides a short description of Naturally Mee</li>
+MainViewController: displays logo, "new user" and "view products" buttons, and provides a short description of Naturally Mee
 
-<li>ProductDisplayViewController-- displays 4 products with labels, and buttons that lead users to "ProductDetailViewController"</li>
+ProductDisplayViewController-- displays 4 products with labels, and buttons that lead users to "ProductDetailViewController"</li>
 
-<li>ProductDetailViewController-- includes an image of a specific product with the name of the product, a brief description, the price, and a button that links you to a site where you can purchase that product. </li>
+ProductDetailViewController-- includes an image of a specific product with the name of the product, a brief description, the price, and a button that links you to a site where you can purchase that product. 
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
