@@ -64,4 +64,4 @@ ProductDetailViewController-- includes an image of a specific product with the n
 - task 3
 - [...]
 
-##paper protocal
+## Paper Protocal
