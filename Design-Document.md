@@ -2,7 +2,7 @@
 Naturally Mee is a space where users can explore natural skincare products. This app enables users to learn more about these products and to make purchases. 
 ​
 ## Audience
-Naturally Mee caters to individuals who care about what they're putting on or in their bodies. 
+Naturally Mee caters to individuals who care about what they're putting in and on their bodies. 
 Our app is for people who appreciate what they look like naturally and desire to find products that support them. 
 
 ## Experience
@@ -36,22 +36,28 @@ ProductDetailViewController-- includes an image of a specific product with the n
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
 ​
-# Weekly Milestone
-## Week 4 - Usable Build
+# Daily Milestone
+## Tuesday - Commit Code to Repository
 [List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
+- task 1: Have table view setup
+- task 2: Connect buttons to website
+- task 3: Gather view controllers
+
+## Wednesday - Usable Build
+[List of tasks needed to be complete before you can start user testing]
+- task 1: Create back button
+- task 2: 
 - task 3
 - [...]
 ​
-## Week 5 - Finish Features
+## Thursday - Finish Features
 [List of tasks to complete the implementation of features]
 - task 1
 - task 2
 - task 3
 - [...]
 ​
-## Week 6 - Polish
+## Friday - Polish
 [List of tasks needed to polish and ship to the app store]
 - task 1
 - task 2
