@@ -25,6 +25,7 @@ From there, users can browse through an array of all natural skincare products. 
 ## Views
 Collection View
 ![](paperProtocol.jpg)
+![](paperProtocol.jpg)
 
 
 ## Controllers
