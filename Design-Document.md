@@ -26,7 +26,7 @@ From there, users can browse through an array of all natural skincare products. 
 Collection View
 ![](paperProtocol.jpg)
 ![](coconutBodyScrub.png)
-/Users/mari/Documents/Make School Projects/imageFromiOS.jpg
+https://user-images.githubusercontent.com/40531646/42979588-d4b5aae6-8b87-11e8-807e-c128f2d78481.jpg
 
 ## Controllers
 MainViewController: displays logo, "new user" and "view products" buttons, and provides a short description of Naturally Mee
